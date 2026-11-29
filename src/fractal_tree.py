@@ -1,3 +1,6 @@
+## Note: This file is excluded from the repository's MIT-licensed scripts 
+## and remains subject to the original author's copyright.
+
 ## The following code draws a fractal tree image using Python.
 
 ## Required imports
